@@ -47,15 +47,15 @@ def rate_limited(ip):
 CV = """\
 Darshangiri Goswami | Graduate / entry-level candidate: Detection & Response (SecOps) | Linux, Cloud & Container Security |
 Identity & Access Management (IAM) | Governance, Risk & Compliance (GRC) | AI in Cybersecurity.
-Location: Berlin, Germany (open to relocation). Available FULL-TIME from October 2026, after completing the M.Sc.
-in September 2026; already interviewing for autumn starts. Work eligibility: as a graduate of a German university
+Location: Berlin, Germany (open to relocation). Available FULL-TIME from October 2026; completed the M.Sc.
+in September 2026 (final grade 2.5 on the German scale); already interviewing for autumn starts. Work eligibility: as a graduate of a German university
 he receives an 18-month post-study residence permit for job-seeking, which allows unrestricted employment, so an
 employer does not need to sponsor him. He is NOT looking for internships or working-student roles.
 Contact: +49 155 1083 7720 | darshangoswami22922@gmail.com | linkedin.com/in/darshangiri-goswami-033283213 | credly.com/users/darshan-goswami.e4c6c92c
 
 SUMMARY
-Information Technology graduate (B.Tech, GPA 8.76/10) completing an M.Sc. in Business Management & Cyber Security in
-September 2026. Works hands-on with the open-source detection and response stack: Zeek sensors and endpoint agents
+Information Technology graduate (B.Tech, GPA 8.76/10) with an M.Sc. in Business Management & Cyber Security,
+completed September 2026. Works hands-on with the open-source detection and response stack: Zeek sensors and endpoint agents
 streaming through Apache Kafka into a Wazuh/OpenSearch indexer, enriched with MISP threat intelligence and automated in
 Python. Has hardened Ubuntu servers against the CIS Benchmark, secured a k3s cluster with RBAC and network policies, and
 reviewed security posture across AWS, Google Cloud Platform, Oracle Cloud, Google Workspace and Microsoft 365. Alongside
@@ -174,7 +174,8 @@ RESEARCH & SPEAKING
   includes a lab reconstruction of one attack chain (github.com/darshan2209/bounded-agent-delegation).
 
 EDUCATION
-- MSc, Business Management & Cyber Security | GISMA University of Applied Sciences, Potsdam, Germany | Sep 2025 to expected Sep 2026.
+- MSc, Business Management & Cyber Security | GISMA University of Applied Sciences, Potsdam, Germany | Sep 2025 to Sep 2026.
+  Final grade 2.5 on the German scale (1.0 best, 4.0 lowest pass), rated 'gut' (good).
 - B.Tech, Information Technology | Swarnim Startup and Innovation University, Gandhinagar, India | Aug 2020 to Jun 2024.
   GPA 8.76/10 (German equivalent 1.6). Core coursework: operating systems, computer networks, database systems,
   programming, information security.
