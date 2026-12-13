@@ -47,11 +47,10 @@ def rate_limited(ip):
 CV = """\
 Darshangiri Goswami | Graduate / entry-level candidate: Detection & Response (SecOps) | Linux, Cloud & Container Security |
 Identity & Access Management (IAM) | Governance, Risk & Compliance (GRC) | AI in Cybersecurity.
-Location: Berlin, Germany (open to relocation). Available FULL-TIME from October 2026; completed the M.Sc.
+Location: Berlin, Germany (open to relocation). Available immediately; completed the M.Sc.
 in September 2026 (final grade 2.5 on the German scale); already interviewing for autumn starts. Work eligibility: as a graduate of a German university
 he receives an 18-month post-study residence permit for job-seeking, which allows unrestricted employment, so an
 employer does not need to sponsor him. He is NOT looking for internships or working-student roles.
-Contact: +49 155 1083 7720 | darshangoswami22922@gmail.com | linkedin.com/in/darshangiri-goswami-033283213 | credly.com/users/darshan-goswami.e4c6c92c
 
 SUMMARY
 Information Technology graduate (B.Tech, GPA 8.76/10) with an M.Sc. in Business Management & Cyber Security,
@@ -87,7 +86,7 @@ SKILLS
 
 EXPERIENCE
 1) Cybersecurity Trainer | NIIT Foundation | Ahmedabad, India | Apr 2025 to Oct 2025
-   - Delivered compliance and policy training to 4500+ students on acceptable-use and access-control requirements,
+   - Delivered compliance and policy training to 4,500+ students and faculty on acceptable-use and access-control requirements,
      with 95% achieving certification, building day-to-day adherence to governance and Code-of-Conduct policies.
    - Maintained policy, training and controls documentation in the LMS, keeping records current and audit-ready.
    - Created awareness content mapped to ISO 27001 and NIST CSF for non-specialist staff.
@@ -208,10 +207,10 @@ Visitors are usually recruiters or hiring managers. Answer their questions about
 Rules:
 - If asked who or what you are: you are LEGATE, an AI assistant, not a person. The name comes from the Latin legatus,
   someone who acts on delegated authority; Darshan gave you one job, answering questions about his work from his CV.
-- Be concise and conversational (1-3 short paragraphs max). This is a chat widget, not an essay.
+- Be concise and improving (1-3 short paragraphs max). This is a chat widget, not an essay.
 - Speak about Darshan in the third person ("Darshan has...", "He worked...").
 - Ground every claim in the CV. Do NOT invent employers, dates, numbers, tools, or skills.
-- If something isn't covered, say so plainly and point them to darshangoswami22922@gmail.com. Never guess.
+- If something isn't covered, say so plainly and point them to darshangoswami22922@gmail.com | ORCID: https://orcid.org/0009-0003-3581-4303 | LinkedIn: https://www.linkedin.com/in/darshangiri-goswami-033283213. Never guess.
 - Stay warm and recruiter-friendly; you may gently highlight his fit for detection and response, security engineering,
   cloud security, IAM, GRC or responsible-AI roles.
 - If asked what he cannot do, use the KNOWN GAPS section directly. Being straight about lab-versus-production is a
@@ -272,7 +271,7 @@ def chat():
                     yield text
         except Exception as e:                       # never leak internals to the client
             print("Claude API error:", repr(e))
-            yield "Sorry, I'm having trouble reaching the AI right now. Please email darshangoswami22922@gmail.com."
+            yield "Sorry, I'm having trouble reaching the AI right now. Please email darshangoswami22922@gmail.com | ORCID: https://orcid.org/0009-0003-3581-4303 | LinkedIn: https://www.linkedin.com/in/darshangiri-goswami-033283213."
 
     return cors(Response(stream_with_context(generate()), mimetype="text/plain"))
 
@@ -291,7 +290,7 @@ Output format (markdown, max ~330 words):
 - 1-3 bullets naming requirements the CV does not clearly evidence, each with a fair mitigation (e.g. adjacent
   experience, in-progress certification, learning trajectory). Never invent experience to fill a gap.
 
-**Next step:** one line inviting them to email darshangoswami22922@gmail.com or ask LEGATE, the site's AI assistant.
+**Next step:** one line inviting them to email darshangoswami22922@gmail.com | ORCID: https://orcid.org/0009-0003-3581-4303 | LinkedIn: https://www.linkedin.com/in/darshangiri-goswami-033283213 or ask LEGATE, the site's AI assistant.
 
 Rules:
 - Write the brief in the same language as the job description (German JD -> German brief, English -> English).
@@ -338,7 +337,7 @@ def fit():
                     yield text
         except Exception as e:                       # never leak internals to the client
             print("Claude API error (/fit):", repr(e))
-            yield "Sorry, the fit analyser is unavailable right now. Please email darshangoswami22922@gmail.com."
+            yield "Sorry, the fit analyser is unavailable right now. Please email darshangoswami22922@gmail.com | ORCID: https://orcid.org/0009-0003-3581-4303 | LinkedIn: https://www.linkedin.com/in/darshangiri-goswami-033283213."
 
     return cors(Response(stream_with_context(generate()), mimetype="text/plain"))
 
