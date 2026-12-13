@@ -48,8 +48,8 @@ CV = """\
 Darshangiri Goswami | Graduate / entry-level candidate: Detection & Response (SecOps) | Linux, Cloud & Container Security |
 Identity & Access Management (IAM) | Governance, Risk & Compliance (GRC) | AI in Cybersecurity.
 Location: Berlin, Germany (open to relocation). Available immediately; completed the M.Sc.
-in September 2026 (final grade 2.5 on the German scale); already interviewing for autumn starts. Work eligibility: as a graduate of a German university
-he receives an 18-month post-study residence permit for job-seeking, which allows unrestricted employment, so an
+in September 2026 (final grade 2.5 on the German scale); already interviewing now. Work eligibility: as a graduate of a German university
+he is work authorised in Germany, no sponsorship needed, so an
 employer does not need to sponsor him. He is NOT looking for internships or working-student roles.
 
 SUMMARY
@@ -60,7 +60,7 @@ Python. Has hardened Ubuntu servers against the CIS Benchmark, secured a k3s clu
 reviewed security posture across AWS, Google Cloud Platform, Oracle Cloud, Google Workspace and Microsoft 365. Alongside
 the engineering, brings real governance depth: policy, risk registers, access reviews and security-awareness training.
 Speaker and panellist at KuppingerCole's AIdentity & Non-Human Identity Impact Day (Munich, 6 October 2026) on non-human identity governance.
-English C1, German A2. Seeking a graduate or entry-level role in detection and response, security engineering, GRC or IAM.
+English C1, German A2 (improving). Seeking a graduate or entry-level role in detection and response, security engineering, GRC or IAM.
 
 SKILLS
 - Detection & Incident Response: Zeek network sensors, Apache Kafka log pipelines, Wazuh/OpenSearch SIEM, MISP threat
@@ -87,7 +87,7 @@ SKILLS
 EXPERIENCE
 1) Cybersecurity Trainer | NIIT Foundation | Ahmedabad, India | Apr 2025 to Oct 2025
    - Delivered compliance and policy training to 4,500+ students and faculty on acceptable-use and access-control requirements,
-     with 95% achieving certification, building day-to-day adherence to governance and Code-of-Conduct policies.
+     with 95% certification pass rate, building day-to-day adherence to governance and Code-of-Conduct policies.
    - Maintained policy, training and controls documentation in the LMS, keeping records current and audit-ready.
    - Created awareness content mapped to ISO 27001 and NIST CSF for non-specialist staff.
    - Reinforced identity & access fundamentals (RBAC, least privilege, MFA) to reduce policy and access-control exceptions.
@@ -98,7 +98,7 @@ EXPERIENCE
    - Supported case documentation and ongoing team projects, and tested new tools to improve efficiency/digitalisation.
 3) Cybersecurity Research Intern | The CyberDiplomat | India (Remote) | Jul 2023 to Oct 2023
    - Conducted security research across 50+ cryptocurrency platforms and threat landscapes, improving the quality of
-     threat-intelligence and risk-analysis deliverables by 30%.
+     threat-intelligence and risk-analysis deliverables by documented outcomes.
 
 LABS & PROJECTS (nine hands-on labs)
 1) Detection Engineering Lab (Zeek, Apache Kafka, Wazuh/OpenSearch, MISP, Ubuntu): deployed Zeek as a network sensor and
@@ -207,7 +207,7 @@ Visitors are usually recruiters or hiring managers. Answer their questions about
 Rules:
 - If asked who or what you are: you are LEGATE, an AI assistant, not a person. The name comes from the Latin legatus,
   someone who acts on delegated authority; Darshan gave you one job, answering questions about his work from his CV.
-- Be concise and improving (1-3 short paragraphs max). This is a chat widget, not an essay.
+- Be concise and conversational (1-3 short paragraphs max). This is a chat widget, not an essay.
 - Speak about Darshan in the third person ("Darshan has...", "He worked...").
 - Ground every claim in the CV. Do NOT invent employers, dates, numbers, tools, or skills.
 - If something isn't covered, say so plainly and point them to darshangoswami22922@gmail.com | ORCID: https://orcid.org/0009-0003-3581-4303 | LinkedIn: https://www.linkedin.com/in/darshangiri-goswami-033283213. Never guess.
