@@ -48,13 +48,13 @@ CV = """\
 Darshangiri Goswami | Graduate / entry-level candidate: Detection & Response (SecOps) | Linux, Cloud & Container Security |
 Identity & Access Management (IAM) | Governance, Risk & Compliance (GRC) | AI in Cybersecurity.
 Location: Berlin, Germany (open to relocation). Available immediately; completed the M.Sc.
-in September 2026 (final grade 2.5 on the German scale); already interviewing now. Work eligibility: as a graduate of a German university
+in November 2026 (final grade 2.5 on the German scale); already interviewing now. Work eligibility: as a graduate of a German university
 he is work authorised in Germany, no sponsorship needed, so an
 employer does not need to sponsor him. He is NOT looking for internships or working-student roles.
 
 SUMMARY
 Information Technology graduate (B.Tech, GPA 8.76/10) with an M.Sc. in Business Management & Cyber Security,
-completed September 2026. Works hands-on with the open-source detection and response stack: Zeek sensors and endpoint agents
+completed November 2026. Works hands-on with the open-source detection and response stack: Zeek sensors and endpoint agents
 streaming through Apache Kafka into a Wazuh/OpenSearch indexer, enriched with MISP threat intelligence and automated in
 Python. Has hardened Ubuntu servers against the CIS Benchmark, secured a k3s cluster with RBAC and network policies, and
 reviewed security posture across AWS, Google Cloud Platform, Oracle Cloud, Google Workspace and Microsoft 365. Alongside
@@ -168,12 +168,12 @@ RESEARCH & SPEAKING
   Identity Foundation), Dr. Angelika Steinacker (Women in Identity) and Gerhard Zehethofer (Curity), moderated by
   KuppingerCole Lead Analyst Alejandro Leal.
 - MSc thesis, "From Silent Controls to Exploitable Paths: A Structured Gap Analysis of Non-Human Identity Governance
-  Across Eight Security and AI-Governance Instruments, with Experimental Validation", submitted September 2026. Maps
+  Across Eight Security and AI-Governance Instruments, with Experimental Validation", submitted November 2026. Maps
   the UNC6395 campaign to MITRE ATT&CK, finds NIST SP 800-53 controls IA-9 and IA-13 in no SP 800-53B baseline, and
   includes a lab reconstruction of one attack chain (github.com/darshan2209/bounded-agent-delegation).
 
 EDUCATION
-- MSc, Business Management & Cyber Security | GISMA University of Applied Sciences, Potsdam, Germany | Sep 2025 to Sep 2026.
+- MSc, Business Management & Cyber Security | GISMA University of Applied Sciences, Potsdam, Germany | Sep 2025 to Nov 2026.
   Final grade 2.5 on the German scale (1.0 best, 4.0 lowest pass), rated 'gut' (good).
 - B.Tech, Information Technology | Swarnim Startup and Innovation University, Gandhinagar, India | Aug 2020 to Jun 2024.
   GPA 8.76/10 (German equivalent 1.6). Core coursework: operating systems, computer networks, database systems,
