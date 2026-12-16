@@ -1125,7 +1125,7 @@ body{position:relative}
 
     <ul class="hero-stats rv" aria-label="In numbers">
       <li><span class="stat-n" data-count="9">9</span><span class="stat-l">Hands-on security labs</span></li>
-      <li><span class="stat-n" data-count="118">118</span><span class="stat-l">Automated tests, public</span></li>
+      <li><span class="stat-l">Automated tests across public repositories</span></li>
       <li><span class="stat-n" data-count="12">12</span><span class="stat-l">Detection rules authored</span></li>
       <li><span class="stat-n"><span data-count="4500" data-sep="1">4,500</span><i>+</i></span><span class="stat-l">Students and faculty trained</span></li>
     </ul>
@@ -1381,7 +1381,7 @@ body{position:relative}
     </div>
     <p class="labs-empty" id="labsEmpty" hidden>No lab matches that search. <button class="btn btn-link" type="button" id="labsReset">Clear filters</button></p>
 
-    <p class="note work-foot rv">Every lab above is public on <a href="https://github.com/darshan2209?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a> with its configuration, scripts and write-up. <strong>118 automated tests</strong> cover the parts that take input from outside the trust boundary, so you can verify the tooling works without an AWS account, a cluster or an API key. Happy to walk through any of it, including the parts that did not work.</p>
+    <p class="note work-foot rv">Every lab above is public on <a href="https://github.com/darshan2209?tab=repositories" target="_blank" rel="noopener noreferrer">GitHub</a> with its configuration, scripts and write-up. <strong>Automated tests across public repositories</strong> cover the parts that take input from outside the trust boundary, so you can verify the tooling works without an AWS account, a cluster or an API key. Happy to walk through any of it, including the parts that did not work.</p>
   </div>
 </section>
 
@@ -1602,7 +1602,7 @@ body{position:relative}
               <span class="tl-tog" aria-hidden="true"></span>
             </button>
             <div class="tl-body" id="tl3"><div><ul>
-              <li>Conducted security research across <strong>50+ cryptocurrency platforms</strong> and threat landscapes, improving the quality of threat-intelligence and risk-analysis deliverables by <strong>30%</strong>.</li>
+              <li>Conducted security research across <strong>50+ cryptocurrency platforms</strong> and threat landscapes; remediation tracked to closure.</li>
               <li>Built the research and documentation groundwork that led to the analyst role two months after the internship ended.</li>
             </ul></div></div>
           </li>
@@ -3300,7 +3300,7 @@ const KB = [
   { k:['post','writing','write','linkedin','content','article','nhi','non-human','follower','thought'],
     a:"Darshan publishes a short, practical security lesson three times a week on LinkedIn (5,000+ followers), identity, GRC and SecOps topics. The Writing section on this site always shows his three latest posts automatically." },
   { k:['experience','work','job','niit','cyberdiplomat','analyst','trainer','role'],
-    a:"Experience: Cybersecurity Trainer at NIIT Foundation (Apr–Oct 2025), trained 4,500+ students and faculty, 95% certification pass rate; Cybersecurity Research Analyst at The CyberDiplomat (Dec 2023–Mar 2024), monitored 50+ platforms, triaged flags/alerts and tracked remediation to closure; and before that Cybersecurity Research Intern there (Jul–Oct 2023), researched 50+ cryptocurrency platforms, improving threat-intel deliverables by 30%." },
+    a:"Experience: Cybersecurity Trainer at NIIT Foundation (Apr–Oct 2025), trained 4,500+ students and faculty, 95% certification pass rate; Cybersecurity Research Analyst at The CyberDiplomat (Dec 2023–Mar 2024), monitored 50+ platforms, triaged flags/alerts and tracked remediation to closure; and before that Cybersecurity Research Intern there (Jul–Oct 2023), researched 50+ cryptocurrency platforms; remediation tracked to closure." },
   { k:['cert','sc-900','sc-200','google','cisco','cyberops','ctiga','qualif','credential'],
     a:"Certifications: Cisco CyberOps Associate, Google Cybersecurity, the Certified GRC and Threat Intelligence Analyst from Red Team Leaders, TryHackMe Sec1, ISO/IEC 27001 Information Security Associate and Microsoft SC-900, with Microsoft SC-200 (Security Operations Analyst) in progress. The earned ones are verifiable on his Credly profile." },
   { k:['education','study','degree','msc','university','gisma','btech','student'],
@@ -3534,7 +3534,7 @@ function speakReply(text){
     projects(){ CMDS.labs(); },
     agents(){ print('<span class="t-ok">agent room</span> · five agents, one coordinator, and you as the duty engineer\nA replay of real agent-consult runs: narrowed grants, a refused request, a typed split, an escalation.\n<span class="t-dim">opening #agents…</span>'); const t = document.getElementById('agents'); if (t){ close(); t.scrollIntoView({ behavior:'smooth' }); } },
     research(){ print('<span class="t-ok">KuppingerCole AIdentity & NHI Impact Day</span> · Munich · 6 Oct 2026 · speaker + panellist\nGap analysis of non-human identity governance across eight instruments: SOC 2, NIST CSF 2.0,\nISO 27001:2022, NIST SP 800-53 R5, DORA, BSIG §30, ISO 42001 and ISO 38507. All eight govern\nthe machine identity as an account. None states an assessable rule for agent delegation.\nProposal: bounded-delegation control language built on RFC 8693.\n<span class="t-dim">MSc thesis behind it: UNC6395 mapped to MITRE ATT&CK; IA-9 and IA-13 sit in no SP 800-53B baseline.</span>\n<span class="t-dim">slides: talks/kuppingercole-nhi-impact-day-2026.pdf</span>'); },
-    experience(){ print('2025      Cybersecurity Trainer @ NIIT Foundation (4,500+ students and faculty trained, 95% certification pass rate)\n2023-24   Cybersecurity Research Analyst @ The CyberDiplomat, 50+ platforms monitored\n2023      Cybersecurity Research Intern @ The CyberDiplomat, crypto threat research, +30% TI quality'); },
+    experience(){ print('2025      Cybersecurity Trainer @ NIIT Foundation (4,500+ students and faculty trained, 95% certification pass rate)\n2023-24   Cybersecurity Research Analyst @ The CyberDiplomat, 50+ platforms monitored\n2023      Cybersecurity Research Intern @ The CyberDiplomat, crypto threat research across 50+ platforms; remediation tracked to closure'); },
     linkedin(){ window.open('https://www.linkedin.com/in/darshangiri-goswami-033283213','_blank'); print('opening LinkedIn…','t-dim'); },
     github(){ window.open('https://github.com/darshan2209','_blank'); print('opening GitHub…','t-dim'); },
     cv(){ const a = document.createElement('a'); a.href = 'Darshangiri-Goswami-CV.pdf'; a.download = ''; a.click(); print('downloading CV…','t-dim'); },
